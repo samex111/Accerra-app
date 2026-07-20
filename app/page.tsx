@@ -1,15 +1,16 @@
 import { Navbar } from "@/components/sections/Navbar";
-import { StatsReveal } from "@/components/sections/StatsReveal";
 import { Problem } from "@/components/sections/Problem";
-import { BentoFeatures } from "@/components/sections/BentoFeatures";
-import { FocusRecovery } from "@/components/sections/FocusRecovery";
-import { AIMemory } from "@/components/sections/AIMemory";
 import { Research } from "@/components/sections/Research";
+import { WhatIsAceraa } from "@/components/sections/WhatIsAceraa";
+import { HowItWorks } from "@/components/sections/HowItWorks";
+import { InsideAceraa } from "@/components/sections/InsideAceraa";
+import { RealExample } from "@/components/sections/RealExample";
+import { Principles } from "@/components/sections/Principles";
+import { TheFuture } from "@/components/sections/TheFuture";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Footer } from "@/components/sections/Footer";
 import { HeroSection } from "@/components/hero";
 import Image from "next/image";
-import AboutAceraa from "@/components/sections/AboutAceraa";
 import AboutWordmark from "@/components/sections/AboutAceraa";
 
 export default function LandingPage() {
@@ -17,7 +18,7 @@ export default function LandingPage() {
     <main className="bg-[#060810]">
       <Navbar />
       <HeroSection
-        backgroundSrc="/flower-image-1.png" // also currently empty — needs a real path
+        backgroundSrc="/flower-image-1.png"
         logo={
           <Image
             src="/aceraa-logo.jpeg"
@@ -27,14 +28,16 @@ export default function LandingPage() {
           />
         }
       />
-      <StatsReveal />
       <Problem />
-      <BentoFeatures />
-      <FocusRecovery />
-      <AIMemory />
       <Research />
+      <WhatIsAceraa />
+      <HowItWorks />
+      <InsideAceraa />
+      <RealExample />
+      <Principles />
+      <TheFuture />
       <FinalCTA />
-      <AboutWordmark></AboutWordmark>
+      <AboutWordmark />
       <Footer />
     </main>
   );

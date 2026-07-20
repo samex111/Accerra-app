@@ -40,16 +40,16 @@ export function Footer() {
   );
 
   return (
-<footer
-  ref={sectionRef}
-  className="
+    <footer
+      ref={sectionRef}
+      className="
     relative
     w-full
     overflow-hidden
     
  
   " style={{
-  background: `
+        background: `
     linear-gradient(
       180deg,
       #f8fafc 0%,
@@ -57,8 +57,8 @@ export function Footer() {
       #e2e8f0 100%
     )
   `
-}}
->
+      }}
+    >
 
 
 
@@ -84,7 +84,7 @@ export function Footer() {
       >
         {/* Floating particles */}
 
-       <ParticleBackground />
+        <ParticleBackground />
 
         {/* glow overlay */}
 
@@ -134,9 +134,8 @@ export function Footer() {
                   font-light
                 "
               >
-                Built around how students
-                actually think, focus,
-                forget, recover, and learn.
+                Building the Student Intelligence Layer
+                for the next generation of learners.
               </p>
             </div>
 

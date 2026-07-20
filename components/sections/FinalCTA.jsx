@@ -29,13 +29,13 @@ export function FinalCTA() {
           whileInView="visible"
           viewport={{ once: true }}
           variants={fadeUp}
-          className="text-4xl md:text-7xl font-light tracking-tight mb-8"
+          className="text-4xl md:text-7xl font-light tracking-tight mb-8 text-white"
         >
-          Education needs <br />
+          We're building the <br />
           <GradientText className="font-cormorant-garamond italic">
-            intelligence
+            intelligence layer
           </GradientText>{" "}
-          infrastructure.
+          for education.
         </motion.h2>
 
         <motion.p
@@ -45,9 +45,9 @@ export function FinalCTA() {
           variants={fadeUp}
           className="text-xl md:text-2xl text-white/60 font-light mb-12 leading-relaxed"
         >
-          The future of learning is not more content.{" "}
+          If you believe every learner deserves to be understood,{" "}
           <br className="hidden md:block" />
-          It is systems that understand how humans learn.
+          join the vision.
         </motion.p>
 
         <motion.button

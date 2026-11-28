@@ -4,27 +4,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowRight, Menu, X } from "lucide-react";
 
-import student from "@/assets/student-field.png";
-import lavender from "@/assets/lavender-field.png";
-import sunflower from "@/assets/sunflower-field.png";
 import { AMark, Wordmark } from "@/components/brand/logo";
 import { ArrowLink, Label } from "@/components/brand/primitives";
 import { nav, site } from "@/lib/content";
+import { menuThumb } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
-/* Thumbnail per menu tile: one of three photos, cropped differently,
-   on a different colour, so nine tiles never look repeated. */
-const thumbs = [
-  { img: student, pos: "50% 70%", bg: "bg-sky" },
-  { img: lavender, pos: "30% 80%", bg: "bg-lilac" },
-  { img: sunflower, pos: "60% 85%", bg: "bg-marigold" },
-  { img: student, pos: "40% 45%", bg: "bg-rose" },
-  { img: sunflower, pos: "20% 60%", bg: "bg-sage" },
-  { img: lavender, pos: "70% 60%", bg: "bg-clay" },
-  { img: student, pos: "80% 20%", bg: "bg-lilac" },
-  { img: lavender, pos: "50% 95%", bg: "bg-sky" },
-  { img: sunflower, pos: "85% 75%", bg: "bg-rose" },
-];
+/* Each tile previews its own section's picture, on its own colour. */
+const tileBg = ["bg-sky", "bg-lilac", "bg-marigold", "bg-rose", "bg-sage", "bg-clay", "bg-lilac", "bg-sky", "bg-rose"];
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -101,7 +88,6 @@ export function SiteHeader() {
           <Label className="mb-6 text-paper/70">Explore Aceraa</Label>
           <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
             {nav.map((item, i) => {
-              const t = thumbs[i % thumbs.length];
               return (
                 <li
                   key={item.href}
@@ -113,15 +99,14 @@ export function SiteHeader() {
                     onClick={close}
                     className="group flex items-center gap-4 border-b border-paper/15 py-3"
                   >
-                    <span className={cn("relative size-16 shrink-0 overflow-hidden p-1.5", t.bg)}>
+                    <span className={cn("relative size-16 shrink-0 overflow-hidden p-1.5", tileBg[i % tileBg.length])}>
                       <span className="relative block size-full overflow-hidden">
                         <Image
-                          src={t.img}
+                          src={menuThumb[item.href]}
                           alt=""
                           fill
                           sizes="64px"
                           className="object-cover transition-transform duration-500 group-hover:scale-110"
-                          style={{ objectPosition: t.pos }}
                         />
                       </span>
                     </span>

@@ -1,6 +1,6 @@
-import student from "@/assets/student-field.png";
 import { Block, Container, Frame, Label } from "@/components/brand/primitives";
 import { chapters, principles } from "@/lib/content";
+import { img } from "@/lib/images";
 
 export function Syllabus() {
   return (
@@ -21,11 +21,10 @@ export function Syllabus() {
               <Block className="top-0 left-0 h-full w-[70%] bg-sage" />
               <Block dither className="top-0 left-[70%] h-[45%] w-[6%] rotate-180 bg-sage" />
               <Frame
-                src={student}
-                alt=""
+                src={img.syllabus}
+                alt="A field of marigolds at dusk"
                 sizes="320px"
                 className="absolute top-8 left-10 h-48 w-[60%]"
-                imgClassName="object-[60%_30%]"
               />
             </div>
           </div>
@@ -65,10 +64,20 @@ export function Principles() {
     <section id="principles" className="grain-paper scroll-mt-12 pb-24 sm:pb-32">
       <Container>
         <div data-reveal className="speckle bg-sky px-5 py-10 sm:px-10 sm:py-14">
-          <Label className="mb-5">Our rules</Label>
-          <h2 className="display max-w-3xl text-[clamp(2.6rem,5vw,4.4rem)]">
-            The rules we build by. They hold in every feature.
-          </h2>
+          <div className="grid gap-8 md:grid-cols-[1.4fr_1fr] md:items-end">
+            <div>
+              <Label className="mb-5">Our rules</Label>
+              <h2 className="display max-w-3xl text-[clamp(2.6rem,5vw,4.4rem)]">
+                The rules we build by. They hold in every feature.
+              </h2>
+            </div>
+            <Frame
+              src={img.principles}
+              alt="A banyan tree at sunrise"
+              sizes="(min-width: 768px) 360px, 90vw"
+              className="hidden aspect-[4/3] w-full max-w-[360px] justify-self-end md:block"
+            />
+          </div>
           <ul className="mt-10 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
             {principles.map((p) => (
               <li key={p.title} className="border-t border-ink/40 py-5">

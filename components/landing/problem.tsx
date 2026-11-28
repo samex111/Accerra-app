@@ -1,6 +1,6 @@
 import { Check } from "lucide-react";
 
-import sunflower from "@/assets/sunflower-field.png";
+import { img } from "@/lib/images";
 import { ArrowLink, Block, Container, Frame, Label } from "@/components/brand/primitives";
 import { students } from "@/lib/content";
 import { cn } from "@/lib/utils";
@@ -37,7 +37,7 @@ export function Problem() {
           <div className="relative sm:min-h-[460px]">
             <Block className="top-0 right-0 hidden h-[62%] w-[58%] bg-sky sm:block" />
             <Frame
-              src={sunflower}
+              src={img.problem}
               alt=""
               sizes="(min-width: 1024px) 30vw, 55vw"
               className="absolute top-[6%] right-[6%] hidden h-[46%] w-[44%] sm:block"

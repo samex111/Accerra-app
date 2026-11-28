@@ -4,9 +4,9 @@ import { useState } from "react";
 import Image from "next/image";
 import { Play } from "lucide-react";
 
-import sunflower from "@/assets/sunflower-field.png";
 import { Block, Label } from "@/components/brand/primitives";
 import { site } from "@/lib/content";
+import { img } from "@/lib/images";
 
 /* YouTube facade: a still image and a play button. The real player
    (about 1 MB of script) loads only when someone presses play. */
@@ -51,22 +51,20 @@ export function Film() {
                 className="group absolute inset-0 cursor-pointer disabled:cursor-default"
               >
                 <Image
-                  src={sunflower}
+                  src={img.film}
                   alt=""
                   fill
                   sizes="(min-width: 1240px) 1180px, 100vw"
                   placeholder="blur"
-                  className="object-cover object-[50%_70%] transition-transform duration-700 group-hover:scale-[1.03]"
+                  className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <span aria-hidden className="absolute inset-0 bg-ink/35" />
-                <span className="absolute inset-0 grid place-items-center">
-                  <span className="flex items-center gap-4">
-                    <span className="grid size-16 place-items-center bg-lilac text-ink transition-transform duration-300 group-hover:scale-110 sm:size-20">
-                      <Play className="ml-1 size-6 fill-current sm:size-7" />
-                    </span>
-                    <span className="display text-left text-3xl sm:text-5xl">
-                      {id ? "Watch the film" : "Film premieres soon"}
-                    </span>
+                {/* The poster carries the logo, so the button sits low and to the left. */}
+                <span className="absolute bottom-4 left-4 flex items-center gap-3 bg-ink py-2 pr-4 pl-2 text-paper sm:bottom-6 sm:left-6">
+                  <span className="grid size-10 place-items-center bg-lilac text-ink transition-transform duration-300 group-hover:scale-110 sm:size-12">
+                    <Play className="ml-0.5 size-5 fill-current" />
+                  </span>
+                  <span className="display text-2xl sm:text-3xl">
+                    {id ? "Watch the film" : "Film premieres soon"}
                   </span>
                 </span>
               </button>

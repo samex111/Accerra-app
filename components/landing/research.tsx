@@ -1,5 +1,6 @@
-import { Container, Label } from "@/components/brand/primitives";
+import { Block, Container, Frame, Label } from "@/components/brand/primitives";
 import { dimensions } from "@/lib/content";
+import { img } from "@/lib/images";
 
 const ecd = [
   { k: "Student model", q: "What do we want to know?", e: "Can this student resolve forces into components on their own?" },
@@ -23,6 +24,16 @@ export function Research() {
               your confidence, the help you asked for. From that evidence it keeps a careful,
               always-revisable picture of how you understand Physics, along five dimensions.
             </p>
+            <div className="relative mt-10 hidden h-56 max-w-md lg:block">
+              <Block className="top-0 left-0 h-[70%] w-[40%] bg-lilac" />
+              <Block dither className="top-[70%] left-0 h-[20%] w-[40%] rotate-180 bg-lilac" />
+              <Frame
+                src={img.research}
+                alt="Stars joined like a knowledge graph above a hill at night"
+                sizes="400px"
+                className="absolute top-5 left-6 h-48 w-[85%]"
+              />
+            </div>
           </div>
 
           <ol className="border-t border-paper/20">

@@ -1,4 +1,4 @@
-import student from "@/assets/student-field.png";
+import { img } from "@/lib/images";
 import { ArrowLink, Block, Frame, Label } from "@/components/brand/primitives";
 import { hero, site } from "@/lib/content";
 
@@ -14,7 +14,7 @@ export function Hero() {
           <Block className="top-0 left-[86%] h-[30%] w-[5.5%] bg-lilac" />
           <Block dither className="top-[18%] left-[86%] h-[16%] w-[5.5%] bg-clay" />
           <Frame
-            src={student}
+            src={img.hero}
             alt="A student sketching on a tablet in a field of pink flowers"
             preload
             sizes="(min-width: 1024px) 45vw, 90vw"

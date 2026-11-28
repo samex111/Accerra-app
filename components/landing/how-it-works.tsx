@@ -1,9 +1,7 @@
 import Image from "next/image";
 
-import student from "@/assets/student-field.png";
-import lavender from "@/assets/lavender-field.png";
-import sunflower from "@/assets/sunflower-field.png";
 import { Container, Label } from "@/components/brand/primitives";
+import { img } from "@/lib/images";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { loop } from "@/lib/content";
 import { cn } from "@/lib/utils";
@@ -14,13 +12,6 @@ const tones = {
   rose: "bg-rose",
   marigold: "bg-marigold",
 };
-
-const thumbs = [
-  { img: student, pos: "45% 70%" },
-  { img: lavender, pos: "40% 85%" },
-  { img: student, pos: "50% 40%" },
-  { img: sunflower, pos: "55% 85%" },
-];
 
 export function HowItWorks() {
   return (
@@ -49,12 +40,11 @@ export function HowItWorks() {
                 <div className="grid gap-5 p-5 sm:grid-cols-[auto_1fr_1.1fr] sm:gap-6 sm:p-6">
                   <div className="relative size-16 -ml-9 overflow-hidden border-4 border-paper sm:-ml-12 sm:size-20">
                     <Image
-                      src={thumbs[i].img}
+                      src={img.steps[i]}
                       alt=""
                       fill
                       sizes="80px"
                       className="object-cover"
-                      style={{ objectPosition: thumbs[i].pos }}
                     />
                   </div>
                   <div>

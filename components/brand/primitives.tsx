@@ -100,7 +100,8 @@ export function Frame({
         alt={alt}
         fill
         sizes={sizes}
-        placeholder="blur"
+        /* SVG illustrations have no blur preview; photos do. */
+        placeholder={src.blurDataURL ? "blur" : "empty"}
         preload={preload}
         className={cn("object-cover", imgClassName)}
       />

@@ -4,7 +4,7 @@ import { useId, useState } from "react";
 import Image from "next/image";
 import { Lightbulb, Play, Sparkles } from "lucide-react";
 
-import lavender from "@/assets/lavender-field.png";
+import { img } from "@/lib/images";
 import { Label } from "@/components/brand/primitives";
 import { cn } from "@/lib/utils";
 
@@ -307,7 +307,7 @@ export function Showcase() {
 
         <div data-reveal className="relative mt-12 overflow-hidden border-[10px] border-paper">
           <Image
-            src={lavender}
+            src={img.product}
             alt=""
             fill
             sizes="(min-width: 1240px) 1200px, 100vw"

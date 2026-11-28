@@ -12,17 +12,132 @@ export const site = {
   socials: [] as { label: string; href: string }[],
 };
 
+/* Page order: hero, film, comparison, then the rest. The menu follows it. */
 export const nav = [
+  { href: "#film", label: "The film", note: "Why we are building this" },
+  { href: "#compare", label: "Compare", note: "Coaching, AI chat, Aceraa" },
   { href: "#problem", label: "The problem", note: "Same score, different student" },
   { href: "#how", label: "How it works", note: "Practise, diagnose, fix, re-test" },
   { href: "#product", label: "Inside Aceraa", note: "The product, screen by screen" },
   { href: "#mvp", label: "What ships first", note: "The MVP, part by part" },
   { href: "#research", label: "The research", note: "Five dimensions of a learner" },
-  { href: "#film", label: "The film", note: "Why we are building this" },
   { href: "#syllabus", label: "Syllabus", note: "Mechanics in depth" },
-  { href: "#principles", label: "Our rules", note: "Principles that hold everywhere" },
   { href: "#faq", label: "Questions", note: "Straight answers" },
 ] as const;
+
+/* ── Comparison ──────────────────────────────────────────────
+   m: yes | partly | no | soon. `note` is the short phrase shown
+   under the mark on wider screens. Competitors are described
+   fairly: where they do something well, they get the mark. */
+export type Mark = { m: "yes" | "partly" | "no" | "soon"; note?: string };
+export type Visual = "state" | "graph" | "memory" | "revision" | "evidence";
+
+export const compareColumns = ["Coaching", "AI chatbots", "Question banks", "Aceraa"] as const;
+export const compareShort = ["Coach", "AI chat", "Q-bank", "Aceraa"] as const;
+
+export const compareRows: {
+  icon: string;
+  feature: string;
+  detail: string;
+  visual?: Visual;
+  values: [Mark, Mark, Mark, Mark];
+}[] = [
+  {
+    icon: "brain",
+    feature: "Knows where you stand before every conversation",
+    detail:
+      "Before the tutor says a word, it reads your current state on exactly the skills in the question: what is strong, what is shaky, what was never tested. Then it answers for you, not for an average student.",
+    visual: "state",
+    values: [{ m: "partly", note: "In small batches" }, { m: "no", note: "Starts fresh" }, { m: "no" }, { m: "yes" }],
+  },
+  {
+    icon: "network",
+    feature: "A knowledge graph of every concept and its prerequisites",
+    detail:
+      "Every JEE Physics chapter broken into single skills, each linked to what it depends on. Stuck on torque? Aceraa traces back through cross products and components until it finds the piece that is actually missing.",
+    visual: "graph",
+    values: [{ m: "partly", note: "In the teacher's head" }, { m: "no" }, { m: "partly", note: "Chapter tags" }, { m: "yes" }],
+  },
+  {
+    icon: "history",
+    feature: "One memory of your whole preparation",
+    detail:
+      "Class 11 to the exam, one or two years of learning, in one place: every attempt, every mistake, every conversation. Nothing lives in a notebook you lost in October.",
+    visual: "memory",
+    values: [{ m: "no", note: "Scattered in notebooks" }, { m: "partly", note: "Loose chat memory" }, { m: "partly", note: "Per app" }, { m: "yes" }],
+  },
+  {
+    icon: "search",
+    feature: "Finds why you got it wrong, then checks",
+    detail:
+      "Aceraa ranks the likely causes of a mistake and confirms the top one with a single targeted question, before it explains anything.",
+    values: [{ m: "partly", note: "If you ask" }, { m: "partly", note: "Explains, never verifies" }, { m: "no", note: "Shows the solution" }, { m: "yes" }],
+  },
+  {
+    icon: "revise",
+    feature: "Knows what to revise, and what to skip",
+    detail:
+      "Revision is the hardest thing a student does, because nobody knows what to leave out. Aceraa does: it knows what you have mastered, what is fading, and what is due, so a revision plan takes a minute, not an evening.",
+    visual: "revision",
+    values: [{ m: "partly", note: "Same plan for all" }, { m: "no" }, { m: "partly", note: "Wrong-answer lists" }, { m: "yes" }],
+  },
+  {
+    icon: "evidence",
+    feature: "Every question saved with your reasoning",
+    detail:
+      "Each question you solve is stored as evidence: your answer, the formula you reached for, your confidence and the help you took. Make the same slip next month and Aceraa shows you the exact step you took last time.",
+    visual: "evidence",
+    values: [{ m: "no" }, { m: "no" }, { m: "partly", note: "Score only" }, { m: "yes" }],
+  },
+  {
+    icon: "library",
+    feature: "JEE PYQs, tagged to exact skills",
+    detail: "Seven to eight years of past papers, each question tagged with the skills it tests, so every answer updates the right part of your map.",
+    values: [{ m: "yes", note: "Printed modules" }, { m: "no", note: "Not JEE-tagged" }, { m: "yes" }, { m: "yes" }],
+  },
+  {
+    icon: "upload",
+    feature: "Your coaching modules become practice",
+    detail: "Upload a module or a test PDF. Aceraa extracts the questions, tags them, and adds them to practice that only you can see.",
+    values: [{ m: "no" }, { m: "partly", note: "Reads it once" }, { m: "no" }, { m: "yes" }],
+  },
+  {
+    icon: "test",
+    feature: "Tests built from your own gaps",
+    detail: "Create a test from what you actually need: due re-tests, confirmed gaps and the chapter your coaching is on.",
+    values: [{ m: "partly", note: "Same test for all" }, { m: "partly", note: "Unchecked questions" }, { m: "partly", note: "Random sets" }, { m: "yes" }],
+  },
+  {
+    icon: "chat",
+    feature: "Doubts at 2 a.m., with a photo or a PDF",
+    detail: "A streaming tutor that already knows your weak skills. Snap the question, attach the page, ask.",
+    values: [{ m: "partly", note: "Class hours" }, { m: "yes" }, { m: "no" }, { m: "yes" }],
+  },
+  {
+    icon: "sparkles",
+    feature: "Explanations you can play with",
+    detail: "The tutor can build an interactive animation for one idea and show it right in the chat: drag the angle, watch the components change.",
+    values: [{ m: "partly", note: "Whiteboard" }, { m: "partly", note: "Text and images" }, { m: "no" }, { m: "yes" }],
+  },
+  {
+    icon: "shield",
+    feature: "Physics you can trust",
+    detail: "Questions, answers and solutions are reviewed by Physics experts. The AI proposes; it never gets the last word on what is correct.",
+    values: [{ m: "yes" }, { m: "partly", note: "Can be confidently wrong" }, { m: "yes" }, { m: "yes" }],
+  },
+  {
+    icon: "book",
+    feature: "NCERT linked to every concept",
+    detail: "Upload NCERT and every skill points to the exact lines that teach it, so the textbook and your practice finally talk to each other.",
+    values: [{ m: "partly", note: "Assigned reading" }, { m: "no" }, { m: "no" }, { m: "soon" }],
+  },
+  {
+    icon: "link",
+    feature: "Works with your coaching, not against it",
+    detail: "Tell Aceraa which chapter your batch is on. Your Today plan follows along, so practice backs up the lecture instead of competing with it.",
+    values: [{ m: "yes", note: "It is the coaching" }, { m: "no", note: "Doesn't know your batch" }, { m: "no" }, { m: "yes", note: "Follows your chapter" }],
+  },
+];
 
 export const hero = {
   kicker: "JEE Physics · Private beta",

@@ -64,9 +64,6 @@ function MarkCell({ mark, aceraa }: { mark: Mark; aceraa?: boolean }) {
         style={{ background: "linear-gradient(90deg, rgb(28 28 26 / 0.45) 50%, transparent 50%)" }}
       />
     );
-  } else if (mark.m === "soon") {
-    label = "Coming soon";
-    symbol = <span className="bg-marigold px-1.5 py-0.5 font-mono text-[10px] text-ink uppercase">Soon</span>;
   } else {
     label = "No";
     symbol = <span className="h-0.5 w-4 bg-ink/30" />;

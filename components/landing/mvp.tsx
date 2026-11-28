@@ -39,7 +39,7 @@ export function Mvp() {
           </div>
           <p data-reveal style={{ ["--d" as string]: 1 }} className="border-l border-line pl-5 leading-relaxed text-muted-foreground">
             Every answer flows from the question to the skills it tests, into your student graph,
-            and from there into the tutor, the diagnosis and tomorrow&apos;s plan.
+            and from there into Aceraa Intelligence, the diagnosis and tomorrow&apos;s plan.
           </p>
         </div>
 

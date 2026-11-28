@@ -26,10 +26,10 @@ export const nav = [
 ] as const;
 
 /* ── Comparison ──────────────────────────────────────────────
-   m: yes | partly | no | soon. `note` is the short phrase shown
+   m: yes | partly | no. `note` is the short phrase shown
    under the mark on wider screens. Competitors are described
    fairly: where they do something well, they get the mark. */
-export type Mark = { m: "yes" | "partly" | "no" | "soon"; note?: string };
+export type Mark = { m: "yes" | "partly" | "no"; note?: string };
 export type Visual = "state" | "graph" | "memory" | "revision" | "evidence";
 
 export const compareColumns = ["Coaching", "AI chatbots", "Question banks", "Aceraa"] as const;
@@ -46,7 +46,7 @@ export const compareRows: {
     icon: "brain",
     feature: "Knows where you stand before every conversation",
     detail:
-      "Before the tutor says a word, it reads your current state on exactly the skills in the question: what is strong, what is shaky, what was never tested. Then it answers for you, not for an average student.",
+      "Before Aceraa says a word, it reads your current state on exactly the skills in the question: what is strong, what is shaky, what was never tested. Then it answers for you, not for an average student.",
     visual: "state",
     values: [{ m: "partly", note: "In small batches" }, { m: "no", note: "Starts fresh" }, { m: "no" }, { m: "yes" }],
   },
@@ -110,13 +110,13 @@ export const compareRows: {
   {
     icon: "chat",
     feature: "Doubts at 2 a.m., with a photo or a PDF",
-    detail: "A streaming tutor that already knows your weak skills. Snap the question, attach the page, ask.",
+    detail: "Aceraa Intelligence already knows your weak skills. Snap the question, attach the page, ask.",
     values: [{ m: "partly", note: "Class hours" }, { m: "yes" }, { m: "no" }, { m: "yes" }],
   },
   {
     icon: "sparkles",
     feature: "Explanations you can play with",
-    detail: "The tutor can build an interactive animation for one idea and show it right in the chat: drag the angle, watch the components change.",
+    detail: "Aceraa can build an interactive animation for one idea and show it right in the chat: drag the angle, watch the components change.",
     values: [{ m: "partly", note: "Whiteboard" }, { m: "partly", note: "Text and images" }, { m: "no" }, { m: "yes" }],
   },
   {
@@ -127,9 +127,9 @@ export const compareRows: {
   },
   {
     icon: "book",
-    feature: "NCERT linked to every concept",
-    detail: "Upload NCERT and every skill points to the exact lines that teach it, so the textbook and your practice finally talk to each other.",
-    values: [{ m: "partly", note: "Assigned reading" }, { m: "no" }, { m: "no" }, { m: "soon" }],
+    feature: "The NCERT definition with every explanation",
+    detail: "NCERT is the base of every competitive exam in India, and its language is the language of JEE. Every concept in Aceraa is built on its NCERT section, so each explanation can show how NCERT defines it, word for word, before going further.",
+    values: [{ m: "partly", note: "Assigned reading" }, { m: "partly", note: "Paraphrases it" }, { m: "no" }, { m: "yes", note: "Word for word" }],
   },
   {
     icon: "link",
@@ -140,10 +140,10 @@ export const compareRows: {
 ];
 
 export const hero = {
-  kicker: "JEE Physics · Private beta",
+  kicker: "Aceraa Intelligence",
   title: ["Every wrong answer", "has a reason."],
   body:
-    "Aceraa is a JEE Physics platform that finds the real reason behind each mistake, fixes that one thing, and checks days later that the fix held.",
+    "Aceraa is the learning intelligence that remembers every student: what they know, why they got it wrong, and what to do next. It finds the real reason behind each mistake, fixes that one thing, and checks days later that the fix held.",
 };
 
 export const students = [
@@ -193,7 +193,7 @@ export const loop = [
     title: "Fix",
     line: "A three-minute lesson on the one thing that is missing.",
     detail:
-      "Not the whole chapter again. The tutor picks how to teach it for you: a diagram, an interactive animation, or a worked contrast with your own wrong step.",
+      "Not the whole chapter again. Aceraa picks how to teach it for you: a diagram, an interactive animation, or a worked contrast with your own wrong step.",
     tone: "rose" as const,
   },
   {
@@ -212,8 +212,8 @@ export const mvp = [
   { icon: "target", title: "Practice", body: "Confidence on every answer, a three-step hint ladder, and solutions only after you try." },
   { icon: "brain", title: "Student graph", body: "Each answer updates exactly the skills that question tests. Nothing else moves it." },
   { icon: "stethoscope", title: "AI diagnosis", body: "Ranks why you went wrong, verifies the top cause, then picks how to teach it." },
-  { icon: "message", title: "Tutor chat", body: "A streaming tutor that already knows your weak skills. Send a photo or a PDF." },
-  { icon: "sparkles", title: "Live animations", body: "The tutor can build an interactive explanation and show it right in the chat." },
+  { icon: "message", title: "Ask Aceraa", body: "Aceraa Intelligence already knows your weak skills. Send a photo or a PDF." },
+  { icon: "sparkles", title: "Live animations", body: "Aceraa can build an interactive explanation and show it right in the chat." },
   { icon: "upload", title: "Your own PDFs", body: "Upload a coaching module; its questions become practice that only you can see." },
   { icon: "calendar", title: "Today plan", body: "Sized to your time, built around re-tests, real gaps and your coaching chapter." },
 ] as const;
@@ -283,3 +283,4 @@ export const faq = [
     a: "Aceraa is in a private beta with a small group of students. Join the list and we will reach out as places open.",
   },
 ];
+

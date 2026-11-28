@@ -33,10 +33,10 @@ const serif = Cormorant_Garamond({
 export const metadata: Metadata = {
   title: "Aceraa: know why you got it wrong",
   description:
-    "Aceraa is a JEE Physics platform that finds the real reason behind every wrong answer, fixes that one thing, and checks days later that the fix held.",
+    "Aceraa is the learning intelligence that remembers every student, finds the real reason behind every wrong answer, fixes that one thing, and checks days later that the fix held.",
   openGraph: {
     title: "Aceraa",
-    description: "The intelligence layer for every student. JEE Physics first.",
+    description: "The intelligence layer for every student.",
   },
 };
 

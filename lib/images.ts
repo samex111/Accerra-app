@@ -31,6 +31,7 @@ export const img = {
 /* Menu thumbnails, keyed by section anchor. */
 export const menuThumb: Record<string, typeof student> = {
   "#compare": paperPlane,
+  "#features": prism,
   "#problem": sunflower,
   "#how": deskNight,
   "#product": lavender,

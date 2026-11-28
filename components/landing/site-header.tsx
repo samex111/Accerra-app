@@ -11,7 +11,7 @@ import { menuThumb } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
 /* Each tile previews its own section's picture, on its own colour. */
-const tileBg = ["bg-sky", "bg-lilac", "bg-marigold", "bg-rose", "bg-sage", "bg-clay", "bg-lilac", "bg-sky", "bg-rose"];
+const tileBg = ["bg-sky", "bg-lilac", "bg-coral", "bg-marigold", "bg-rose", "bg-sage", "bg-clay", "bg-lilac", "bg-sky", "bg-rose"];
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);

@@ -16,6 +16,7 @@ export const site = {
 export const nav = [
   { href: "#film", label: "The film", note: "Why we are building this" },
   { href: "#compare", label: "Compare", note: "Coaching, AI chat, Aceraa" },
+  { href: "#features", label: "Features", note: "What Aceraa Intelligence does" },
   { href: "#problem", label: "The problem", note: "Same score, different student" },
   { href: "#how", label: "How it works", note: "Practise, diagnose, fix, re-test" },
   { href: "#product", label: "Inside Aceraa", note: "The product, screen by screen" },

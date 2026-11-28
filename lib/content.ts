@@ -284,3 +284,64 @@ export const faq = [
   },
 ];
 
+/* ── Features ────────────────────────────────────────────────
+   The interactive list: pick a feature, its mock plays beside it.
+   `id` picks the panel in components/landing/features.tsx. */
+export const features = [
+  {
+    id: "intelligence",
+    tab: "Intelligence",
+    title: "Aceraa Intelligence",
+    line: "Watch it think before it answers.",
+    body: "Ask anything. It finds the concept, reads your learning history, decides what you actually need, then pulls the NCERT definition, a question from your own module and your past tests to prove where you stand.",
+  },
+  {
+    id: "graph",
+    tab: "Graph",
+    title: "Knowledge graph",
+    line: "Every concept, and what it stands on.",
+    body: "Each chapter is broken into single skills linked to their prerequisites, built on NCERT. Stuck on torque? It walks back through the graph until it finds the one piece that is missing.",
+  },
+  {
+    id: "ncert",
+    tab: "NCERT",
+    title: "NCERT, word for word",
+    line: "The definition JEE is written in.",
+    body: "NCERT is the base of every competitive exam in India. With every explanation, Aceraa can show exactly how NCERT states the idea, then builds on it in the language JEE uses.",
+  },
+  {
+    id: "modules",
+    tab: "Modules",
+    title: "Your modules, understood",
+    line: "Upload a coaching module. Get practice.",
+    body: "Aceraa reads the PDF, extracts every question, tags each one to the skills it tests, and adds them to practice only you can see.",
+  },
+  {
+    id: "tests",
+    tab: "Tests",
+    title: "Tests that remember",
+    line: "Three months of tests, read together.",
+    body: "Every test is kept with the evidence behind it: your answer, your step, your confidence. Aceraa compares them across months and shows you the exact step that keeps repeating.",
+  },
+  {
+    id: "map",
+    tab: "Map",
+    title: "Your own map",
+    line: "See what you know, and what is next.",
+    body: "Every skill with its status and the evidence behind it. What is strong, what is shaky, what was never tested, and what to learn next.",
+  },
+  {
+    id: "revision",
+    tab: "Revision",
+    title: "Revision, on time",
+    line: "A nudge just before you forget.",
+    body: "Aceraa knows what is fading and what you can skip. It tells you when to revise, what to revise, and builds the session for you.",
+  },
+  {
+    id: "days",
+    tab: "Daily",
+    title: "Every day, on record",
+    line: "Two hundred days, one glance.",
+    body: "Every day has a plan, and every plan is kept: what was set, what got done, what was missed and what moved to tomorrow. Open any day to see exactly what happened.",
+  },
+] as const;

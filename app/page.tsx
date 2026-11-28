@@ -1,6 +1,7 @@
 import { RevealObserver } from "@/components/brand/reveal-observer";
 import { Faq, Join, SiteFooter } from "@/components/landing/closing";
 import { Compare } from "@/components/landing/compare";
+import { Features } from "@/components/landing/features";
 import { Film } from "@/components/landing/film";
 import { Hero } from "@/components/landing/hero";
 import { HowItWorks } from "@/components/landing/how-it-works";
@@ -19,6 +20,7 @@ export default function LandingPage() {
         <Hero />
         <Film />
         <Compare />
+        <Features />
         <Problem />
         <HowItWorks />
         <Showcase />

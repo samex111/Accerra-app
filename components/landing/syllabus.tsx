@@ -1,0 +1,84 @@
+import student from "@/assets/student-field.png";
+import { Block, Container, Frame, Label } from "@/components/brand/primitives";
+import { chapters, principles } from "@/lib/content";
+
+export function Syllabus() {
+  return (
+    <section id="syllabus" className="grain-paper scroll-mt-12 py-24 sm:py-32">
+      <Container>
+        <div className="grid gap-14 lg:grid-cols-[1fr_1.2fr]">
+          <div data-reveal>
+            <Label className="mb-5">Syllabus</Label>
+            <h2 className="display text-[clamp(2.8rem,5.6vw,4.8rem)]">
+              All of Physics mapped. Mechanics in depth.
+            </h2>
+            <p className="mt-6 max-w-md leading-relaxed text-muted-foreground">
+              The knowledge graph holds every JEE Physics chapter from day one, broken into
+              single skills with the prerequisites between them. These chapters ship with full
+              questions, lessons and diagnosis.
+            </p>
+            <div className="relative mt-12 hidden h-64 lg:block">
+              <Block className="top-0 left-0 h-full w-[70%] bg-sage" />
+              <Block dither className="top-0 left-[70%] h-[45%] w-[6%] rotate-180 bg-sage" />
+              <Frame
+                src={student}
+                alt=""
+                sizes="320px"
+                className="absolute top-8 left-10 h-48 w-[60%]"
+                imgClassName="object-[60%_30%]"
+              />
+            </div>
+          </div>
+
+          <ol className="border-t border-ink">
+            {chapters.map((c, i) => (
+              <li
+                key={c}
+                data-reveal
+                style={{ ["--d" as string]: i % 4 }}
+                className="group flex items-baseline gap-5 border-b border-line py-3.5"
+              >
+                <span className="w-7 font-mono text-[11px] text-muted-foreground">
+                  {String(i).padStart(2, "0")}
+                </span>
+                <span className="display text-[clamp(1.6rem,2.6vw,2.2rem)] transition-transform duration-300 group-hover:translate-x-1">
+                  {c}
+                </span>
+              </li>
+            ))}
+            <li className="flex items-baseline gap-5 py-3.5 text-muted-foreground">
+              <span className="w-7 font-mono text-[11px]">+</span>
+              <span className="text-[15px]">
+                The rest of JEE Physics, from Gravitation to Modern Physics, is mapped and follows
+                chapter by chapter
+              </span>
+            </li>
+          </ol>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+export function Principles() {
+  return (
+    <section id="principles" className="grain-paper scroll-mt-12 pb-24 sm:pb-32">
+      <Container>
+        <div data-reveal className="speckle bg-sky px-5 py-10 sm:px-10 sm:py-14">
+          <Label className="mb-5">Our rules</Label>
+          <h2 className="display max-w-3xl text-[clamp(2.6rem,5vw,4.4rem)]">
+            The rules we build by. They hold in every feature.
+          </h2>
+          <ul className="mt-10 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+            {principles.map((p) => (
+              <li key={p.title} className="border-t border-ink/40 py-5">
+                <h3 className="text-lg font-semibold tracking-tight">{p.title}</h3>
+                <p className="mt-2 text-[14px] leading-snug">{p.body}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Container>
+    </section>
+  );
+}

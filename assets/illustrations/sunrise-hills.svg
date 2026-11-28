@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6efe2"/>
+      <stop offset=".6" stop-color="#f7c6a5"/>
+      <stop offset="1" stop-color="#ec8b6f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <circle cx="200" cy="168" r="44" fill="#fbe1b6"/>
+  <circle cx="200" cy="168" r="62" fill="#fbe1b6" opacity=".35"/>
+  <!-- snow peaks -->
+  <path d="M0 176 L60 120 L96 150 L150 92 L198 140 L246 98 L300 150 L342 116 L400 164 V220 H0Z" fill="#b8a3d8"/>
+  <path d="M150 92 L134 110 L146 108 L156 118 L164 106 L172 112Z M246 98 L232 114 L244 112 L252 120 L260 110Z M60 120 L50 130 L60 128 L68 134Z M342 116 L332 126 L342 124 L350 130Z" fill="#f6efe2"/>
+  <!-- mist -->
+  <rect y="178" width="400" height="10" fill="#f6efe2" opacity=".45"/>
+  <!-- layered ridges -->
+  <path d="M0 200 Q70 172 140 190 T280 184 T400 192 V300 H0Z" fill="#8f7fb0"/>
+  <path d="M0 224 Q90 200 190 218 T400 212 V300 H0Z" fill="#7d9667"/>
+  <path d="M0 252 Q120 228 240 246 T400 240 V300 H0Z" fill="#5f7a4f"/>
+  <path d="M0 276 Q140 260 280 272 T400 270 V300 H0Z" fill="#3e5536"/>
+  <!-- pines on the nearest ridge -->
+  <g fill="#2e4228">
+    <path d="M40 272 l8 -26 l8 26z"/><path d="M58 274 l6 -18 l6 18z"/><path d="M330 268 l9 -30 l9 30z"/><path d="M350 270 l6 -20 l6 20z"/>
+  </g>
+  <g stroke="#5b3d3a" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M110 70 q6 -6 12 0 q6 -6 12 0"/><path d="M136 88 q5 -5 10 0 q5 -5 10 0"/><path d="M284 60 q5 -5 10 0 q5 -5 10 0"/>
+  </g>
+</svg>

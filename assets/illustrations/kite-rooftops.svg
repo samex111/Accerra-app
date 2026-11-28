@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b49ae6"/>
+      <stop offset=".55" stop-color="#f094b8"/>
+      <stop offset="1" stop-color="#f6b766"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <!-- kite -->
+  <g transform="translate(262 78) rotate(12)">
+    <path d="M0 -34 L26 0 L0 40 L-26 0Z" fill="#ec6b58"/>
+    <path d="M0 -34 L26 0 L0 40Z" fill="#e9a53d"/>
+    <path d="M0 -34 V40 M-26 0 H26" stroke="#7a3a2a" stroke-width="1.2"/>
+    <path d="M0 40 q-8 14 0 24 q8 10 0 22" stroke="#7a3a2a" stroke-width="1.2" fill="none"/>
+    <path d="M-5 58 l5 4 l5 -4 l-5 -3z M-5 78 l5 4 l5 -4 l-5 -3z" fill="#1c1c1a"/>
+  </g>
+  <path d="M262 80 Q200 160 128 196" stroke="#1c1c1a" stroke-width="1" fill="none" stroke-opacity=".7"/>
+  <!-- birds -->
+  <g stroke="#2a2235" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M70 60 q6 -6 12 0 q6 -6 12 0"/><path d="M100 82 q4 -4 8 0 q4 -4 8 0"/>
+  </g>
+  <!-- far rooftops -->
+  <path d="M0 196 H34 V178 H70 V190 H108 V170 H150 V186 H196 V174 H236 V188 H280 V166 H318 V182 H360 V172 H400 V300 H0Z" fill="#9c6a8c"/>
+  <!-- near rooftops with water tanks, parapets and lit windows -->
+  <g fill="#4a2f45">
+    <path d="M0 228 H60 V206 H120 V232 H170 V212 H236 V236 H290 V200 H350 V222 H400 V300 H0Z"/>
+    <rect x="76" y="188" width="22" height="18" rx="3"/>
+    <rect x="304" y="182" width="28" height="18" rx="3"/>
+    <rect x="186" y="198" width="14" height="14"/>
+  </g>
+  <g fill="#f6b766">
+    <rect x="18" y="246" width="10" height="12"/><rect x="84" y="226" width="10" height="12"/><rect x="190" y="232" width="10" height="12"/><rect x="214" y="232" width="10" height="12"/><rect x="308" y="222" width="10" height="12"/><rect x="368" y="244" width="10" height="12"/><rect x="140" y="252" width="10" height="12"/>
+  </g>
+  <!-- the flyer -->
+  <g fill="#2a1d2a">
+    <circle cx="128" cy="196" r="5"/>
+    <path d="M122 212 Q122 202 128 202 Q135 202 135 212 V232 H122Z"/>
+    <path d="M133 206 L128 196" stroke="#2a1d2a" stroke-width="3"/>
+  </g>
+  <path d="M0 270 H400 V300 H0Z" fill="#33202f"/>
+</svg>

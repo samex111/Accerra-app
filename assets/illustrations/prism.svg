@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1c1a"/>
+      <stop offset="1" stop-color="#2c2a3c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f0ea" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#9dc7de" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g stroke="#f2f0ea" stroke-opacity=".06">
+    <path d="M0 50 H400 M0 100 H400 M0 150 H400 M0 200 H400 M0 250 H400 M50 0 V300 M100 0 V300 M150 0 V300 M200 0 V300 M250 0 V300 M300 0 V300 M350 0 V300"/>
+  </g>
+  <!-- incoming white beam -->
+  <path d="M0 196 L172 160" stroke="#fff" stroke-width="4"/>
+  <path d="M0 196 L172 160" stroke="#fff" stroke-width="14" stroke-opacity=".12"/>
+  <!-- spectrum: red bends least (top), violet most (bottom) -->
+  <path d="M226 166 L400 96 L400 114 Z" fill="#ec6b58"/>
+  <path d="M226 166 L400 114 L400 132 Z" fill="#f0934a"/>
+  <path d="M226 166 L400 132 L400 150 Z" fill="#f2c94c"/>
+  <path d="M226 166 L400 150 L400 168 Z" fill="#7fb069"/>
+  <path d="M226 166 L400 168 L400 186 Z" fill="#5b9bd5"/>
+  <path d="M226 166 L400 186 L400 204 Z" fill="#9b7fe0"/>
+  <!-- inside the glass -->
+  <path d="M172 160 L226 166" stroke="#fff" stroke-width="3" stroke-opacity=".8"/>
+  <!-- prism -->
+  <path d="M200 70 L268 214 H132Z" fill="url(#glass)" stroke="#f2f0ea" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M200 70 L180 214" stroke="#f2f0ea" stroke-opacity=".2" stroke-width="2"/>
+  <!-- base shadow -->
+  <ellipse cx="200" cy="222" rx="80" ry="6" fill="#000" opacity=".35"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fb3d1"/>
+      <stop offset="1" stop-color="#e9eef0"/>
+    </linearGradient>
+    <g id="cloud" fill="#fff">
+      <circle cx="0" cy="0" r="20"/><circle cx="22" cy="-10" r="24"/><circle cx="48" cy="0" r="18"/><rect x="-10" y="0" width="68" height="16" rx="8"/>
+    </g>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <use href="#cloud" transform="translate(40 70) scale(.9)" opacity=".9"/>
+  <use href="#cloud" transform="translate(270 50) scale(1.2)"/>
+  <use href="#cloud" transform="translate(300 170) scale(.7)" opacity=".8"/>
+  <use href="#cloud" transform="translate(110 190) scale(.6)" opacity=".7"/>
+  <!-- the parabola: launched bottom-left, peaks, comes back down -->
+  <path d="M30 268 Q200 -10 370 268" fill="none" stroke="#1c1c1a" stroke-width="2" stroke-dasharray="6 6" stroke-opacity=".55"/>
+  <circle cx="30" cy="268" r="4" fill="#1c1c1a"/>
+  <circle cx="370" cy="268" r="5" fill="none" stroke="#1c1c1a" stroke-width="2"/>
+  <!-- plane near the top, pointing along the path (slightly descending) -->
+  <g transform="translate(232 128) rotate(14)">
+    <path d="M-34 -10 L30 0 L-34 14 L-20 2Z" fill="#f2f0ea" stroke="#1c1c1a" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M-20 2 L30 0 L-26 22Z" fill="#c4a6f2" stroke="#1c1c1a" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+  <!-- ground -->
+  <path d="M0 268 Q100 252 200 262 T400 258 V300 H0Z" fill="#7d9667"/>
+  <path d="M0 282 Q120 270 240 280 T400 276 V300 H0Z" fill="#5f7a4f"/>
+</svg>

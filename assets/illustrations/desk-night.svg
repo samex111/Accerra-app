@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151a33"/>
+      <stop offset="1" stop-color="#3d3f74"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy="0" r="1">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="moon"><rect width="400" height="300" fill="#fff"/><circle cx="118" cy="62" r="17" fill="#000"/></mask>
+  </defs>
+  <rect width="400" height="300" fill="#2a2c45"/>
+  <!-- window -->
+  <rect x="40" y="26" width="190" height="150" fill="url(#night)"/>
+  <circle cx="108" cy="68" r="19" fill="#f5e7c2" mask="url(#moon)"/>
+  <g fill="#f2f0ea"><circle cx="170" cy="50" r="1.4"/><circle cx="200" cy="80" r="1"/><circle cx="62" cy="110" r="1.2"/><circle cx="150" cy="120" r="1"/><circle cx="210" cy="140" r="1.4"/><circle cx="76" cy="46" r="1"/></g>
+  <path d="M40 150 L70 132 L96 146 L130 120 L170 142 L200 128 L230 140 V176 H40Z" fill="#1c2036"/>
+  <rect x="40" y="26" width="190" height="150" fill="none" stroke="#c9b9a2" stroke-width="8"/>
+  <path d="M135 26 V176 M40 101 H230" stroke="#c9b9a2" stroke-width="5"/>
+  <!-- lamp light -->
+  <path d="M300 92 L210 242 H400 V242 L330 92Z" fill="url(#glow)"/>
+  <!-- desk -->
+  <rect y="230" width="400" height="70" fill="#8a5a3b"/>
+  <rect y="230" width="400" height="6" fill="#a8714b"/>
+  <!-- lamp -->
+  <path d="M362 230 H392 V236 H362Z" fill="#1c1c1a"/>
+  <path d="M377 230 L350 150 L312 100" stroke="#1c1c1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M292 82 L336 70 L340 104 L300 112Z" fill="#e9a53d"/>
+  <!-- notebook -->
+  <path d="M170 248 L250 238 L258 262 L176 274Z" fill="#f2f0ea"/>
+  <path d="M250 238 L330 246 L322 272 L258 262Z" fill="#e4ddd2"/>
+  <g stroke="#9dc7de" stroke-width="1.4"><path d="M182 254 L246 246"/><path d="M184 260 L248 252"/><path d="M186 266 L250 258"/><path d="M262 250 L322 256"/><path d="M262 256 L320 262"/></g>
+  <path d="M206 250 Q214 242 222 252 T240 248" stroke="#bb6b3d" stroke-width="1.6" fill="none"/>
+  <path d="M286 238 L340 226" stroke="#e9a53d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M340 226 L346 225" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round"/>
+  <!-- chai -->
+  <path d="M86 214 H116 L112 248 H90Z" fill="#f2f0ea" fill-opacity=".35" stroke="#f2f0ea" stroke-opacity=".7"/>
+  <path d="M88 224 H114 L112 248 H90Z" fill="#b5703c"/>
+  <path d="M96 206 Q92 198 98 190 M106 206 Q102 196 108 188" stroke="#f2f0ea" stroke-opacity=".5" stroke-width="2" fill="none"/>
+  <!-- plant -->
+  <path d="M18 230 H52 L48 210 H22Z" fill="#bb6b3d"/>
+  <path d="M35 210 C20 190 22 170 30 160 M35 210 C46 186 54 178 62 172 M35 210 C34 190 40 176 44 168" stroke="#7d9667" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

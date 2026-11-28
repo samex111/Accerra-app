@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e3bf"/>
+      <stop offset="1" stop-color="#f2a37f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <circle cx="300" cy="170" r="40" fill="#fbeed2"/>
+  <path d="M0 190 Q80 160 160 180 T320 172 T400 176 V230 H0Z" fill="#d8a98e"/>
+  <path d="M0 210 Q100 186 210 204 T400 198 V240 H0Z" fill="#a9a07a"/>
+  <!-- trunk and aerial roots -->
+  <g stroke="#4a3426" stroke-linecap="round">
+    <path d="M178 250 C176 214 170 190 160 150 M196 250 C198 214 206 190 222 150" stroke-width="16" fill="none"/>
+    <g stroke-width="2.2" stroke-opacity=".85">
+      <path d="M96 132 V252"/><path d="M112 128 V248"/><path d="M128 140 V250"/><path d="M144 136 V254"/>
+      <path d="M240 136 V252"/><path d="M258 130 V250"/><path d="M274 140 V246"/><path d="M290 132 V252"/><path d="M304 140 V244"/>
+    </g>
+  </g>
+  <!-- canopy -->
+  <g fill="#3f5a3a">
+    <circle cx="110" cy="116" r="40"/><circle cx="160" cy="92" r="50"/><circle cx="222" cy="88" r="52"/><circle cx="282" cy="112" r="44"/><circle cx="76" cy="132" r="26"/><circle cx="318" cy="132" r="28"/>
+    <rect x="70" y="112" width="270" height="34" rx="17"/>
+  </g>
+  <g fill="#5c7a4c">
+    <circle cx="150" cy="78" r="26"/><circle cx="214" cy="70" r="30"/><circle cx="268" cy="94" r="22"/><circle cx="108" cy="104" r="18"/>
+  </g>
+  <g fill="#7d9667"><circle cx="208" cy="58" r="12"/><circle cx="146" cy="68" r="10"/><circle cx="262" cy="84" r="9"/></g>
+  <!-- ground -->
+  <path d="M0 248 Q200 236 400 248 V300 H0Z" fill="#7d9667"/>
+  <path d="M0 266 Q200 256 400 266 V300 H0Z" fill="#5f7a4f"/>
+  <!-- two birds -->
+  <g stroke="#4a3426" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M330 52 q6 -6 12 0 q6 -6 12 0"/><path d="M356 74 q5 -5 10 0 q5 -5 10 0"/>
+  </g>
+</svg>

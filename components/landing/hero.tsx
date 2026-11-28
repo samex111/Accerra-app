@@ -27,10 +27,21 @@ export function Hero() {
 
         <div className="order-1 px-5 sm:px-8 lg:order-2 lg:pr-12 lg:pl-0">
           <Label className="rise mb-6 text-paper/70">{hero.kicker}</Label>
-          <h1 className="display rise text-[clamp(3.4rem,8.2vw,7.4rem)]" style={{ ["--d" as string]: 1 }}>
-            {hero.title[0]}
-            <br />
-            {hero.title[1]}
+          {/* Taller line height than .display, so ascenders and descenders never touch. */}
+          <h1 className="display rise text-[clamp(3rem,6.4vw,6rem)] !leading-[1.06]" style={{ ["--d" as string]: 1 }}>
+            {hero.title.map((line, i) => (
+              <span key={i} className="block">
+                {line.map((part) =>
+                  typeof part === "string" ? (
+                    part
+                  ) : (
+                    <span key={part.key} className="text-lilac">
+                      {part.key}
+                    </span>
+                  )
+                )}
+              </span>
+            ))}
           </h1>
           <div className="rise mt-8 max-w-xl border-t border-paper/25 pt-6" style={{ ["--d" as string]: 2 }}>
             <p className="text-[15px] leading-relaxed text-paper/80 sm:text-base">{hero.body}</p>

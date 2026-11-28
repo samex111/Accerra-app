@@ -142,9 +142,13 @@ export const compareRows: {
 
 export const hero = {
   kicker: "Aceraa Intelligence",
-  title: ["Every wrong answer", "has a reason."],
-  body:
-    "Aceraa is the learning intelligence that remembers every student: what they know, why they got it wrong, and what to do next. It finds the real reason behind each mistake, fixes that one thing, and checks days later that the fix held.",
+  /* Each line is a list of parts; marked parts are the key words, shown in lilac. */
+  title: [
+    ["The ", { key: "persistent" }],
+    [{ key: "intelligence layer" }],
+    ["for learning."],
+  ] as (string | { key: string })[][],
+  body: "It remembers your entire journey: every answer, every mistake, every revision. Then it uses all of it to decide what you should do next.",
 };
 
 export const students = [

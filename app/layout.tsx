@@ -1,51 +1,64 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Antonio, Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const display = Antonio({
   subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display-face",
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const body = Geist({
   subsets: ["latin"],
+  variable: "--font-body",
+  display: "swap",
+});
+
+const label = Geist_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-label",
+  display: "swap",
+});
+
+const serif = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["500"],
+  style: ["italic"],
+  variable: "--font-serif-face",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Aceraa",
-  description: "Building the Intelligence Layer for Every Student",
+  title: "Aceraa: know why you got it wrong",
+  description:
+    "Aceraa is a JEE Physics platform that finds the real reason behind every wrong answer, fixes that one thing, and checks days later that the fix held.",
+  openGraph: {
+    title: "Aceraa",
+    description: "The intelligence layer for every student. JEE Physics first.",
+  },
 };
-export default function RootLayout( { children }: { children: React.ReactNode }) {
+
+export const viewport: Viewport = {
+  themeColor: "#1c1c1a",
+};
+
+// Runs before first paint so scroll-reveal content starts hidden
+// without a flash, and stays visible if JS never runs.
+const jsFlag = `document.documentElement.classList.add('js')`;
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html
+      lang="en"
+      className={`${display.variable} ${body.variable} ${label.variable} ${serif.variable}`}
+      suppressHydrationWarning
+    >
       <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400;1,500;1,600;1,700&family=Geist:wght@100;200;300;400;500;600;700;800;900&display=swap"
-          rel="stylesheet"
-        />
-        <style>{`
-          :root {
-            --font-geist: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            --font-cormorant: 'Cormorant Garamond', Georgia, serif;
-          }
-          
-          body {
-            font-family: var(--font-geist);
-          }
-          
-          .font-geist {
-            font-family: var(--font-geist);
-          }
-          
-          .font-cormorant-garamond {
-            font-family: var(--font-cormorant);
-          }
-        `}</style>
+        <script dangerouslySetInnerHTML={{ __html: jsFlag }} />
       </head>
-      <body className="font-geist antialiased bg-[#060810] text-white">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

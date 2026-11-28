@@ -1,113 +1,168 @@
 @import "tailwindcss";
 
+/* ───────────────────────── Aceraa tokens ─────────────────────────
+   Ink and paper alternate section by section. The pastels are only
+   ever used as collage blocks and accents, never as text colours.  */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ink: #1c1c1a;
+  --ink-2: #262624;
+  --ink-line: rgb(242 240 234 / 0.16);
+  --paper: #f2f0ea;
+  --paper-2: #e4ddd2;
+  --sand: #cdc1b2;
+  --line: rgb(28 28 26 / 0.18);
+
+  --lilac: #c4a6f2;
+  --rose: #f094b8;
+  --coral: #ec6b58;
+  --clay: #bb6b3d;
+  --marigold: #e9a53d;
+  --sage: #7d9667;
+  --sky: #9dc7de;
+
+  /* shadcn semantic tokens, mapped onto the brand palette */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
+  --secondary: var(--paper-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--paper-2);
+  --muted-foreground: #5d5a54;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--lilac);
+  --radius: 0px;
 }
 
 @theme inline {
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-sand: var(--sand);
+  --color-lilac: var(--lilac);
+  --color-rose: var(--rose);
+  --color-coral: var(--coral);
+  --color-clay: var(--clay);
+  --color-marigold: var(--marigold);
+  --color-sage: var(--sage);
+  --color-sky: var(--sky);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-label);
+  --font-display: var(--font-display-face);
+  --font-serif: var(--font-serif-face);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-/* ════════════════════════════════════════════
-   Hero Section Animations
-   ════════════════════════════════════════════ */
-
-/* Concept node breathing — subtle scale + opacity pulse */
-@keyframes concept-pulse {
-  0%, 100% { opacity: 0.3; transform: scale(1); }
-  50% { opacity: 0.6; transform: scale(1.15); }
+::selection {
+  background: var(--lilac);
+  color: var(--ink);
 }
 
-.hero-concept-breathe {
-  animation: concept-pulse 4s ease-in-out infinite;
-  animation-delay: calc(var(--i, 0) * 0.3s);
+/* Display type: tall, condensed, tight. */
+.display {
+  font-family: var(--font-display-face), "Arial Narrow", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+  text-wrap: balance;
 }
 
-/* Subtle drift for nodes */
-@keyframes concept-drift {
-  0%, 100% { transform: translate(0, 0); }
-  25% { transform: translate(0.5px, -0.8px); }
-  50% { transform: translate(-0.3px, 0.5px); }
-  75% { transform: translate(0.4px, 0.3px); }
+/* Film grain. One small SVG tile, rasterised once and repeated,
+   so it costs nothing while scrolling. */
+.grain {
+  background-color: var(--ink);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.grain-paper {
+  background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* Paper texture laid over a coloured block. */
+.speckle {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* Hub pulse ring expansion */
-@keyframes hub-pulse {
-  0% {
-    transform: scale(1);
-    opacity: 0.3;
-  }
-  100% {
-    transform: scale(2.5);
-    opacity: 0;
-  }
+/* Pixel-dither fade: the element's background colour shows only
+   where the dither mask has pixels. */
+.dither {
+  -webkit-mask-image: url("/textures/dither.png");
+  mask-image: url("/textures/dither.png");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  image-rendering: pixelated;
 }
 
-/* Silhouette draw animation (stroke-dashoffset) */
-.hero-silhouette-draw {
-  stroke-dasharray: 2000;
-  stroke-dashoffset: 2000;
-  animation: silhouette-draw 2s ease-out forwards;
-  animation-delay: 1s;
+/* Scroll reveal. Hidden only once the inline script in <head> has
+   marked the page as JS-capable, so content never stays invisible. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 700ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: calc(var(--d, 0) * 90ms);
+}
+.js [data-reveal][data-in] {
+  opacity: 1;
+  transform: none;
 }
 
-@keyframes silhouette-draw {
-  to { stroke-dashoffset: 0; }
+/* Hero entrance: CSS only, runs once on load. */
+@keyframes rise {
+  from { opacity: 0; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes slide-in {
+  from { opacity: 0; transform: translate3d(-28px, 0, 0); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: calc(var(--d, 0) * 110ms); }
+.slide-in { animation: slide-in 1000ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: calc(var(--d, 0) * 110ms); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .rise, .slide-in { animation: none; }
+  *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; }
 }
 
-/* Ambient floating particles */
-.hero-ambient-particle {
-  animation: ambient-float linear infinite;
-  will-change: transform, opacity;
+/* Underlined mono links, as in the footer. */
+.mono-link {
+  font-family: var(--font-label), ui-monospace, monospace;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
 }
+.mono-link:hover { text-decoration-color: var(--lilac); }
 
-@keyframes ambient-float {
-  0% {
-    transform: translateY(0) translateX(0);
-    opacity: 0;
-  }
-  10% {
-    opacity: 0.15;
-  }
-  50% {
-    transform: translateY(-30vh) translateX(10px);
-    opacity: 0.1;
-  }
-  90% {
-    opacity: 0.05;
-  }
-  100% {
-    transform: translateY(-60vh) translateX(-5px);
-    opacity: 0;
-  }
-}
-
-/* Chain activation glow */
-@keyframes chain-glow {
-  0% { filter: drop-shadow(0 0 2px rgba(255,255,255,0.4)); }
-  100% { filter: drop-shadow(0 0 0px rgba(255,255,255,0)); }
-}
-
-/* Particle trail glow */
-@keyframes particle-glow {
-  0%, 100% { filter: drop-shadow(0 0 1px rgba(255,255,255,0.3)); }
-  50% { filter: drop-shadow(0 0 3px rgba(255,255,255,0.5)); }
-}
-
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

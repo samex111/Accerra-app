@@ -52,8 +52,8 @@ export function Join() {
               <Label className="mb-8">Plug in</Label>
               <h2 className="display text-[clamp(2.4rem,4.4vw,3.6rem)]">Get started with Aceraa.</h2>
               <p className="mt-4 max-w-sm leading-relaxed text-muted-foreground">
-                We are opening Aceraa to a small group of JEE students first, so we can check
-                that every diagnosis is right before we grow.
+                Sign in with Google, tell Aceraa your class, exam and daily time, and start
+                practising. It learns how you think from your first answer.
               </p>
               <div className="mt-8">
                 <ArrowLink href={site.joinUrl} size="lg">
@@ -77,7 +77,7 @@ export function Join() {
             <h3 className="mt-0 text-2xl font-semibold tracking-tight lg:mt-[3.25rem]">For parents and teachers</h3>
             <p className="mt-3 leading-relaxed text-ink/75">
               Aceraa works beside coaching, not against it. If you teach Physics and want to help
-              check diagnoses during the beta, we would love to hear from you.
+              check diagnoses, we would love to hear from you.
             </p>
             {site.contactEmail && (
               <div className="mt-6">

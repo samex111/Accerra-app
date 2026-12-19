@@ -2,7 +2,7 @@
 
 > Aceraa is an AI learning app for Indian students preparing for JEE Main and JEE Advanced, starting with Physics. It is "the persistent intelligence layer for learning": it remembers every answer a student gives, finds the real reason behind each wrong answer, teaches the one missing concept, and re-tests it days later without hints.
 
-Aceraa works alongside coaching rather than replacing it. It is in a private beta. Website: https://www.aceraa.in. Beta app: https://app.aceraa.in. Contact: founder@aceraa.in.
+Aceraa works alongside coaching rather than replacing it. Website: https://www.aceraa.in. App: https://app.aceraa.in. Contact: founder@aceraa.in.
 
 ## What Aceraa does
 

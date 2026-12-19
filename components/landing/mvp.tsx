@@ -72,7 +72,7 @@ export function Mvp() {
             <Label className="mb-5">Why this is not a chatbot</Label>
             <h3 className="display text-[clamp(2.2rem,4vw,3.4rem)]">The AI proposes. Your answers decide.</h3>
             <div className="mt-7">
-              <ArrowLink href={site.joinUrl}>Try it in the beta</ArrowLink>
+              <ArrowLink href={site.joinUrl}>Try Aceraa</ArrowLink>
             </div>
           </div>
           <div data-reveal style={{ ["--d" as string]: 1 }}>

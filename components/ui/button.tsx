@@ -13,7 +13,7 @@ const buttonVariants = cva(
         ink: "border-ink bg-ink text-paper hover:bg-ink-2 shadow-[0_2px_0_var(--lilac)]",
         /* light chip, for ink sections */
         paper: "border-paper bg-paper text-ink hover:bg-white shadow-[0_2px_0_var(--lilac)]",
-        /* the one loud button: join the beta */
+        /* the one loud button: get started */
         lilac: "border-lilac bg-lilac text-ink hover:bg-[#d3bdf6]",
         outline: "border-current bg-transparent hover:bg-current/10",
         ghost: "border-transparent bg-transparent hover:bg-current/10",

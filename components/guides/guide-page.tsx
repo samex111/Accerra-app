@@ -315,7 +315,7 @@ export function GuidePage({ guide }: { guide: Guide }) {
             </h2>
             <p className="mt-4 max-w-xl leading-relaxed text-ink/75">
               Aceraa gives you {guide.title} PYQs, works out why you got one wrong, teaches that
-              one skill and re-tests it days later. It is in a private beta for JEE students.
+              one skill and re-tests it days later. Sign in and start with this chapter.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ArrowLink href={site.joinUrl} size="lg">Get started</ArrowLink>

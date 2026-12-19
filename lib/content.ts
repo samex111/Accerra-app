@@ -3,7 +3,7 @@
    docs/mvp-v1.md and docs/mvp-v2-plan.md. */
 
 export const site = {
-  /* Where "Get started" goes: the beta app's sign-in page. */
+  /* Where "Get started" goes: the app's sign-in page. */
   joinUrl: "https://app.aceraa.in/sign-in",
   /* YouTube video id of the product film, e.g. "dQw4w9WgXcQ".
      Leave empty until the film is public; the section then shows a poster. */
@@ -287,8 +287,8 @@ export const faq = [
     a: "Your Google sign-in, your preparation setup (class, exam, daily time, coaching chapter, test dates) and your answers. Nothing else personal.",
   },
   {
-    q: "How do I get in?",
-    a: "Aceraa is in a private beta with a small group of students. Join the list and we will reach out as places open.",
+    q: "How do I start?",
+    a: "Sign in with your Google account at app.aceraa.in, set up your class, exam and daily study time, and start practising.",
   },
 ];
 

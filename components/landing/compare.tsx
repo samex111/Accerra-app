@@ -161,7 +161,7 @@ export function Compare() {
               Marks describe what each option is built to do for one student. Plenty of great
               teachers do more; Aceraa is how the rest of your preparation remembers it.
             </p>
-            <ArrowLink href={site.joinUrl}>Get Aceraa in the beta</ArrowLink>
+            <ArrowLink href={site.joinUrl}>Get started with Aceraa</ArrowLink>
           </div>
         </div>
       </Container>

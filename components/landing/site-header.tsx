@@ -59,7 +59,7 @@ export function SiteHeader() {
           href={site.joinUrl}
           className="group flex items-center gap-2 bg-lilac px-3.5 text-[13px] font-medium text-ink transition-colors hover:bg-[#d3bdf6] sm:px-4"
         >
-          Join the beta
+          Get started
           <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
         </a>
       </header>
@@ -128,7 +128,7 @@ export function SiteHeader() {
             </p>
             <div onClick={close}>
               <ArrowLink href={site.joinUrl} variant="lilac" size="lg">
-                Join the beta
+                Get started
               </ArrowLink>
             </div>
           </div>

@@ -3,7 +3,7 @@
    docs/mvp-v1.md and docs/mvp-v2-plan.md. */
 
 export const site = {
-  /* Where "Join the beta" goes: the beta app's sign-in page. */
+  /* Where "Get started" goes: the beta app's sign-in page. */
   joinUrl: "https://app.aceraa.in/sign-in",
   /* YouTube video id of the product film, e.g. "dQw4w9WgXcQ".
      Leave empty until the film is public; the section then shows a poster. */

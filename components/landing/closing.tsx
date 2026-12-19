@@ -50,14 +50,14 @@ export function Join() {
           <div className="speckle relative grid gap-8 bg-paper-2 px-6 py-10 sm:grid-cols-[1.2fr_1fr] sm:px-10 sm:py-14">
             <div>
               <Label className="mb-8">Plug in</Label>
-              <h2 className="display text-[clamp(2.4rem,4.4vw,3.6rem)]">Join the private beta.</h2>
+              <h2 className="display text-[clamp(2.4rem,4.4vw,3.6rem)]">Get started with Aceraa.</h2>
               <p className="mt-4 max-w-sm leading-relaxed text-muted-foreground">
                 We are opening Aceraa to a small group of JEE students first, so we can check
                 that every diagnosis is right before we grow.
               </p>
               <div className="mt-8">
                 <ArrowLink href={site.joinUrl} size="lg">
-                  Request an invite
+                  Get started
                 </ArrowLink>
               </div>
             </div>
@@ -133,7 +133,7 @@ export function SiteFooter() {
             The intelligence layer for every student. Starting with JEE Physics, built in India.
           </p>
           <ArrowLink href={site.joinUrl} variant="paper">
-            Join the beta
+            Get started
           </ArrowLink>
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-paper/15 pt-6 pb-6 text-[12px] text-paper/50">

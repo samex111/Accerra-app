@@ -318,7 +318,7 @@ export function GuidePage({ guide }: { guide: Guide }) {
               one skill and re-tests it days later. It is in a private beta for JEE students.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <ArrowLink href={site.joinUrl} size="lg">Join the beta</ArrowLink>
+              <ArrowLink href={site.joinUrl} size="lg">Get started</ArrowLink>
               <ArrowLink href="/physics" variant="outline" size="lg">All Physics chapters</ArrowLink>
             </div>
           </section>

@@ -47,7 +47,7 @@ export function Hero() {
             <p className="text-[15px] leading-relaxed text-paper/80 sm:text-base">{hero.body}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <ArrowLink href={site.joinUrl} variant="lilac">
-                Join the beta
+                Get started
               </ArrowLink>
               <ArrowLink href="#film" variant="paper">
                 Watch the film

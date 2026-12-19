@@ -11,10 +11,12 @@ import { Research } from "@/components/landing/research";
 import { Showcase } from "@/components/landing/showcase";
 import { SiteHeader } from "@/components/landing/site-header";
 import { Principles, Syllabus } from "@/components/landing/syllabus";
+import { homeJsonLd } from "@/lib/seo";
 
 export default function LandingPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: homeJsonLd() }} />
       <SiteHeader />
       <main>
         <Hero />

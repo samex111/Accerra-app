@@ -110,7 +110,7 @@ function IntelligencePanel() {
               <span className="mt-0.5 grid size-4 place-items-center">
                 {step > i ? <Check aria-hidden className="size-3.5 text-sage" strokeWidth={3} /> : step === i ? <Spinner /> : null}
               </span>
-              <span className="mt-px font-mono text-[10px] text-muted-foreground uppercase">{r.k}</span>
+              <span className="mt-px font-mono text-[10px] text-ink/70 uppercase">{r.k}</span>
               <span className={cn(r.k === "NCERT" && "font-serif text-[15px] leading-tight italic")}>
                 {r.t}
                 {r.src && <span className="ml-1.5 font-sans text-[10px] not-italic text-muted-foreground">{r.src}</span>}

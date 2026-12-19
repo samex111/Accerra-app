@@ -1,0 +1,27 @@
+# Aceraa
+
+> Aceraa is an AI learning app for Indian students preparing for JEE Main and JEE Advanced, starting with Physics. It is "the persistent intelligence layer for learning": it remembers every answer a student gives, finds the real reason behind each wrong answer, teaches the one missing concept, and re-tests it days later without hints.
+
+Aceraa works alongside coaching rather than replacing it. It is in a private beta. Website: https://www.aceraa.in. Beta app: https://app.aceraa.in. Contact: founder@aceraa.in.
+
+## What Aceraa does
+
+- Knowledge graph: every JEE Physics chapter broken into single skills, each linked to its prerequisites and built on NCERT.
+- Practice on 7-8 years of JEE previous-year questions (PYQs), each tagged to the exact skills it tests, with confidence on every answer and a three-step hint ladder.
+- AI diagnosis: ranks the likely causes of a mistake and confirms the top one with a targeted question before explaining.
+- Fix: a short lesson on the one missing concept (diagram, interactive animation, or a worked contrast with the student's own wrong step).
+- Re-test: a fresh, hint-free question days later; only this marks a skill as strong.
+- Ask Aceraa: doubts with a photo or PDF, answered with the student's weak skills in mind, with the NCERT definition word for word.
+- Upload coaching modules or test PDFs; their questions become private practice.
+- Today plan sized to the student's time, following their coaching chapter.
+
+## Principles
+
+- Only answers change a student's map; chatting or reading never counts as knowing.
+- The AI proposes, evidence decides: a diagnosis is a hypothesis until a verification question supports it.
+- Questions and solutions are reviewed by Physics experts.
+
+## Pages
+
+- [Home](https://www.aceraa.in/): the product, how it works, comparison with coaching, AI chatbots and question banks, FAQ.
+- [Film](https://www.youtube.com/watch?v=Afn-PiSEj18): Aceraa, Building the Intelligence Layer for Every Student (3 min).

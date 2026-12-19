@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowRight, Menu, X } from "lucide-react";
@@ -32,18 +33,18 @@ export function SiteHeader() {
 
   return (
     <>
-      <a
-        href="#top"
+      <Link
+        href="/#top"
         aria-label="Aceraa, back to top"
         className="fixed top-0 left-0 z-40 grid size-11 place-items-center bg-ink text-paper sm:size-12"
       >
         <AMark className="size-5" />
-      </a>
+      </Link>
 
       <header className="fixed top-0 right-0 z-40 flex h-11 items-stretch bg-ink text-paper sm:h-12">
-        <a href="#top" className="hidden items-center px-4 text-[19px] sm:flex">
+        <Link href="/#top" className="hidden items-center px-4 text-[19px] sm:flex">
           <Wordmark />
-        </a>
+        </Link>
         <button
           type="button"
           onClick={() => setOpen(true)}
@@ -94,8 +95,8 @@ export function SiteHeader() {
                   className={cn("transition-[opacity,transform] duration-500", open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0")}
                   style={{ transitionDelay: open ? `${80 + i * 35}ms` : "0ms" }}
                 >
-                  <a
-                    href={item.href}
+                  <Link
+                    href={`/${item.href}`}
                     onClick={close}
                     className="group flex items-center gap-4 border-b border-paper/15 py-3"
                   >
@@ -115,7 +116,7 @@ export function SiteHeader() {
                       <span className="block font-mono text-[11px] text-paper/55">{item.note}</span>
                     </span>
                     <ArrowRight className="size-4 shrink-0 transition-transform group-hover:translate-x-1" />
-                  </a>
+                  </Link>
                 </li>
               );
             })}

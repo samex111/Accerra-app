@@ -17,7 +17,7 @@ export function Hero() {
             src={img.hero}
             alt="A student sketching on a tablet in a field of pink flowers"
             preload
-            sizes="(min-width: 1024px) 45vw, 90vw"
+            sizes="(min-width: 1024px) 38vw, 72vw"
             className="absolute top-[24%] left-0 h-[58%] w-[73%] shadow-[0_30px_60px_-20px_rgb(0_0_0/0.6)]"
             imgClassName="object-[50%_62%]"
           />

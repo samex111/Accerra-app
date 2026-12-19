@@ -22,7 +22,7 @@ export function AMark({ className, title = "Aceraa" }: { className?: string; tit
    echoing the brand logotype. */
 export function Wordmark({ className }: { className?: string }) {
   return (
-    <span className={cn("inline-flex items-baseline leading-none", className)} aria-label="Aceraa">
+    <span className={cn("inline-flex items-baseline leading-none", className)} role="img" aria-label="Aceraa">
       <span aria-hidden className="font-serif text-[1.18em] italic">
         A
       </span>

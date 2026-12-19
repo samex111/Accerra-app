@@ -1,6 +1,11 @@
+import Link from "next/link";
 import { Block, Container, Frame, Label } from "@/components/brand/primitives";
 import { chapters, principles } from "@/lib/content";
+import { guideHref, physicsChapters } from "@/lib/guides";
 import { img } from "@/lib/images";
+
+/* A chapter's guide slug, if its public guide is live. */
+const guideFor = (title: string) => physicsChapters.find((p) => p.live && p.title === title)?.slug;
 
 export function Syllabus() {
   return (
@@ -40,9 +45,21 @@ export function Syllabus() {
                 <span className="w-7 font-mono text-[11px] text-muted-foreground">
                   {String(i).padStart(2, "0")}
                 </span>
-                <span className="display text-[clamp(1.6rem,2.6vw,2.2rem)] transition-transform duration-300 group-hover:translate-x-1">
-                  {c}
-                </span>
+                {guideFor(c) ? (
+                  <Link
+                    href={guideHref(guideFor(c)!)}
+                    className="flex flex-1 items-baseline justify-between gap-4"
+                  >
+                    <span className="display text-[clamp(1.6rem,2.6vw,2.2rem)] underline decoration-lilac decoration-2 underline-offset-4 transition-transform duration-300 group-hover:translate-x-1">
+                      {c}
+                    </span>
+                    <span className="shrink-0 font-mono text-[10px] uppercase">Free guide</span>
+                  </Link>
+                ) : (
+                  <span className="display text-[clamp(1.6rem,2.6vw,2.2rem)] transition-transform duration-300 group-hover:translate-x-1">
+                    {c}
+                  </span>
+                )}
               </li>
             ))}
             <li className="flex items-baseline gap-5 py-3.5 text-muted-foreground">

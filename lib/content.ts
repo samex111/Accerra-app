@@ -3,13 +3,16 @@
    docs/mvp-v1.md and docs/mvp-v2-plan.md. */
 
 export const site = {
-  /* Where "Join the beta" goes. Swap for the app or a waitlist form. */
-  joinUrl: "mailto:founder@aceraa.in?subject=Aceraa%20beta%20invite",
+  /* Where "Join the beta" goes: the beta app's sign-in page. */
+  joinUrl: "https://app.aceraa.in/sign-in",
   /* YouTube video id of the product film, e.g. "dQw4w9WgXcQ".
      Leave empty until the film is public; the section then shows a poster. */
   filmYoutubeId: "Afn-PiSEj18",
   contactEmail: "founder@aceraa.in",
-  socials: [] as { label: string; href: string }[],
+  socials: [
+    { label: "Aceraa on LinkedIn", icon: "linkedin", href: "https://www.linkedin.com/company/aceraa" },
+    { label: "Aceraa on X", icon: "x", href: "https://x.com/AceraaHQ" },
+  ] as { label: string; icon: "linkedin" | "x"; href: string }[],
 };
 
 /* Page order: hero, film, comparison, then the rest. The menu follows it. */

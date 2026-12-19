@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Antonio, Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
+import { seo, siteJsonLd, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 const display = Antonio({
@@ -31,13 +32,36 @@ const serif = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Aceraa: the persistent intelligence layer for learning",
-  description:
-    "Aceraa is the learning intelligence that remembers every student, finds the real reason behind every wrong answer, fixes that one thing, and checks days later that the fix held.",
-  openGraph: {
-    title: "Aceraa",
-    description: "The intelligence layer for every student.",
+  metadataBase: new URL(siteUrl),
+  title: { default: seo.title, template: "%s | Aceraa" },
+  description: seo.description,
+  applicationName: seo.name,
+  category: "education",
+  alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large", "max-video-preview": -1 },
   },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: seo.name,
+    locale: seo.locale,
+    title: seo.title,
+    description: seo.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: seo.twitter,
+    title: seo.title,
+    description: seo.description,
+  },
+  /* Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION in Vercel only if Search Console
+     is verified by HTML tag; DNS verification needs nothing here. */
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export const viewport: Viewport = {
@@ -51,12 +75,13 @@ const jsFlag = `document.documentElement.classList.add('js')`;
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="en"
+      lang="en-IN"
       className={`${display.variable} ${body.variable} ${label.variable} ${serif.variable}`}
       suppressHydrationWarning
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: jsFlag }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: siteJsonLd() }} />
       </head>
       <body>{children}</body>
     </html>

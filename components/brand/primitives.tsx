@@ -103,6 +103,7 @@ export function Frame({
         /* SVG illustrations have no blur preview; photos do. */
         placeholder={src.blurDataURL ? "blur" : "empty"}
         preload={preload}
+        fetchPriority={preload ? "high" : undefined}
         className={cn("object-cover", imgClassName)}
       />
     </div>

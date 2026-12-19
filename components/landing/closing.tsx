@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { AMark, Wordmark } from "@/components/brand/logo";
 import { ArrowLink, Block, Container, Frame, Label } from "@/components/brand/primitives";
+import { socialIcons } from "@/components/brand/social-icons";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { faq, nav, site } from "@/lib/content";
 import { img } from "@/lib/images";
@@ -109,11 +111,18 @@ export function SiteFooter() {
                 <li className="text-[13px] text-paper/60">{["Start here", "Product", "More"][i]}</li>
                 {col.map((n) => (
                   <li key={n.href}>
-                    <a href={n.href} className="mono-link text-[12px]">
+                    <Link href={`/${n.href}`} className="mono-link text-[12px]">
                       {n.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
+                {i === 2 && (
+                  <li>
+                    <Link href="/physics" className="mono-link text-[12px]">
+                      JEE Physics guides
+                    </Link>
+                  </li>
+                )}
               </ul>
             ))}
           </div>
@@ -129,11 +138,29 @@ export function SiteFooter() {
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-paper/15 pt-6 pb-6 text-[12px] text-paper/50">
           <p>© {year} Aceraa</p>
-          {site.contactEmail && (
-            <a href={`mailto:${site.contactEmail}`} className="mono-link text-paper/80">
-              {site.contactEmail}
-            </a>
-          )}
+          <div className="flex items-center gap-5">
+            {site.socials.map((s) => {
+              const Icon = socialIcons[s.icon];
+              return (
+                <a
+                  key={s.href}
+                  href={s.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={s.label}
+                  title={s.label}
+                  className="text-paper/70 transition-colors hover:text-paper"
+                >
+                  <Icon className="size-[18px]" />
+                </a>
+              );
+            })}
+            {site.contactEmail && (
+              <a href={`mailto:${site.contactEmail}`} className="mono-link text-paper/80">
+                {site.contactEmail}
+              </a>
+            )}
+          </div>
         </div>
       </Container>
 

@@ -25,3 +25,4 @@ Aceraa works alongside coaching rather than replacing it. Website: https://www.a
 
 - [Home](https://www.aceraa.in/): the product, how it works, comparison with coaching, AI chatbots and question banks, FAQ.
 - [Film](https://www.youtube.com/watch?v=Afn-PiSEj18): Aceraa, Building the Intelligence Layer for Every Student (3 min).
+- [Research](https://www.aceraa.in/research): "Connecting a knowledge graph to how each student learns", by Sameer Patel (sameer@aceraa.in), who designed and built Aceraa's knowledge graph, student map and retrieval.

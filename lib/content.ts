@@ -15,7 +15,8 @@ export const site = {
   ] as { label: string; icon: "linkedin" | "x"; href: string }[],
 };
 
-/* Page order: hero, film, comparison, then the rest. The menu follows it. */
+/* Page order: hero, film, comparison, then the rest. The menu follows it.
+   "#…" is a section of the home page, "/…" is a page of its own. */
 export const nav = [
   { href: "#film", label: "The film", note: "Why we are building this" },
   { href: "#compare", label: "Compare", note: "Coaching, AI chat, Aceraa" },
@@ -24,10 +25,15 @@ export const nav = [
   { href: "#how", label: "How it works", note: "Practise, diagnose, fix, re-test" },
   { href: "#product", label: "Inside Aceraa", note: "The product, screen by screen" },
   { href: "#mvp", label: "What ships first", note: "The MVP, part by part" },
-  { href: "#research", label: "The research", note: "Five dimensions of a learner" },
+  { href: "#research", label: "The student model", note: "Five dimensions of a learner" },
   { href: "#syllabus", label: "Syllabus", note: "Mechanics in depth" },
   { href: "#faq", label: "Questions", note: "Straight answers" },
+  { href: "/research", label: "Research", note: "The knowledge graph, by Sameer Patel" },
 ] as const;
+
+export function navHref(href: string) {
+  return href.startsWith("#") ? `/${href}` : href;
+}
 
 /* ── Comparison ──────────────────────────────────────────────
    m: yes | partly | no. `note` is the short phrase shown

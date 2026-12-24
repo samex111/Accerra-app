@@ -28,7 +28,7 @@ export const img = {
   join: sunriseHills,
 };
 
-/* Menu thumbnails, keyed by section anchor. */
+/* Menu thumbnails, keyed by the menu item's href. */
 export const menuThumb: Record<string, typeof student> = {
   "#compare": paperPlane,
   "#features": prism,
@@ -40,4 +40,5 @@ export const menuThumb: Record<string, typeof student> = {
   "#film": filmPoster,
   "#syllabus": marigold,
   "#faq": kiteRooftops,
+  "/research": banyan,
 };

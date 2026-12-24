@@ -10,6 +10,7 @@
 
 import { faq, mvp, site } from "@/lib/content";
 import type { Guide } from "@/lib/guides/types";
+import { author, paper, references } from "@/lib/research";
 
 /* Canonical origin. aceraa.in 308-redirects here, so this is the one URL. */
 export const siteUrl = "https://www.aceraa.in";
@@ -245,6 +246,48 @@ export function hubJsonLd(chapters: { title: string; slug: string; live: boolean
       breadcrumbLd([
         ["Aceraa", "/"],
         ["JEE Physics", "/physics"],
+      ]),
+    ],
+  });
+}
+
+/* ── Research ────────────────────────────────────────────────
+   Article, not ScholarlyArticle: it has not been peer reviewed. */
+export function researchJsonLd() {
+  const url = `${siteUrl}${paper.path}`;
+  return ld({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        url,
+        headline: paper.title,
+        description: paper.description,
+        abstract: paper.abstract.join(" "),
+        inLanguage: "en-IN",
+        isAccessibleForFree: true,
+        datePublished: paper.published,
+        dateModified: paper.published,
+        keywords: paper.areas,
+        author: { "@id": `${url}#author` },
+        publisher: { "@id": `${siteUrl}/#organization` },
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        citation: references.map((r) => ({ "@type": "ScholarlyArticle", name: r.title, url: r.href })),
+      },
+      {
+        "@type": "Person",
+        "@id": `${url}#author`,
+        name: author.name,
+        jobTitle: author.role,
+        email: author.email,
+        url,
+        worksFor: { "@id": `${siteUrl}/#organization` },
+        knowsAbout: paper.areas,
+      },
+      breadcrumbLd([
+        ["Aceraa", "/"],
+        ["Research", paper.path],
       ]),
     ],
   });

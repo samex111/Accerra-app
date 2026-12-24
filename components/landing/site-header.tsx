@@ -7,12 +7,12 @@ import { ArrowRight, Menu, X } from "lucide-react";
 
 import { AMark, Wordmark } from "@/components/brand/logo";
 import { ArrowLink, Label } from "@/components/brand/primitives";
-import { nav, site } from "@/lib/content";
+import { nav, navHref, site } from "@/lib/content";
 import { menuThumb } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
 /* Each tile previews its own section's picture, on its own colour. */
-const tileBg = ["bg-sky", "bg-lilac", "bg-coral", "bg-marigold", "bg-rose", "bg-sage", "bg-clay", "bg-lilac", "bg-sky", "bg-rose"];
+const tileBg = ["bg-sky", "bg-lilac", "bg-coral", "bg-marigold", "bg-rose", "bg-sage", "bg-clay", "bg-lilac", "bg-sky", "bg-rose", "bg-sage"];
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -96,7 +96,7 @@ export function SiteHeader() {
                   style={{ transitionDelay: open ? `${80 + i * 35}ms` : "0ms" }}
                 >
                   <Link
-                    href={`/${item.href}`}
+                    href={navHref(item.href)}
                     onClick={close}
                     className="group flex items-center gap-4 border-b border-paper/15 py-3"
                   >

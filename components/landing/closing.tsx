@@ -3,7 +3,7 @@ import { AMark, Wordmark } from "@/components/brand/logo";
 import { ArrowLink, Block, Container, Frame, Label } from "@/components/brand/primitives";
 import { socialIcons } from "@/components/brand/social-icons";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { faq, nav, site } from "@/lib/content";
+import { faq, nav, navHref, site } from "@/lib/content";
 import { img } from "@/lib/images";
 
 export function Faq() {
@@ -111,7 +111,7 @@ export function SiteFooter() {
                 <li className="text-[13px] text-paper/60">{["Start here", "Product", "More"][i]}</li>
                 {col.map((n) => (
                   <li key={n.href}>
-                    <Link href={`/${n.href}`} className="mono-link text-[12px]">
+                    <Link href={navHref(n.href)} className="mono-link text-[12px]">
                       {n.label}
                     </Link>
                   </li>
